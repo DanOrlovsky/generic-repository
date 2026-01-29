@@ -1,0 +1,11 @@
+@GenericRepositoryExample.Web_HostAddress = http://localhost:5178
+
+POST {{GenericRepositoryExample.Web_HostAddress}}/api/authors/
+Content-Type: application/json
+Accept: application/json
+Body:
+### Create a new author
+{
+    "name": "Steven King"
+}
+###

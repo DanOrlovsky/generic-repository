@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GenericRepositoryExample.Application/GenericRepositoryExample.Application.csproj" Id="b53f42e9-4565-425d-8026-c3d8a3cd449a" />
+    <Project Path="src/GenericRepositoryExample.Infrastructure/GenericRepositoryExample.Infrastructure.csproj" Id="f88eaf1b-596e-4bd8-931a-1c8ef2cbc35b" />
+    <Project Path="src/GenericRepositoryExample.Common/GenericRepositoryExample.Common.csproj" Id="9331ba3d-db36-498f-bd78-29fd357c1143" />
+    <Project Path="src/GenericRepositoryExample.Web/GenericRepositoryExample.Web.csproj" Id="14c6e4f4-48ac-4222-bb13-319d313477b4" />
+  </Folder>
+</Solution>
